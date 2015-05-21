@@ -1,4 +1,4 @@
-Welcome to the lshort2014 wiki!
+Welcome to the lshort 5.04 wiki!
 
 lshort Version 5.04, October 29, 2014
 https://www.ctan.org/tex-archive/info/lshort/english/
@@ -8,3 +8,5 @@ https://www.ctan.org/tex-archive/info/lshort/english/
 https://www.ctan.org/tex-archive/info/lshort/korean
 
 lshort 4.17-kr는 무려 10년이 지난 오래된 글이지만 지금 읽어봐도 좋은 자료입니다.
+
+참고 http://wiki.ktug.org/wiki/wiki.php/LshortTranslationProject
