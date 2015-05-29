@@ -4,6 +4,8 @@ lshort Version 5.04, October 29, 2014
 https://www.ctan.org/tex-archive/info/lshort/english/
 를 우리말로 번역하고자 함
 
+위 링크에서 받은 파일을 번역하면서 하나씩 하나씩 올리려고 합니다.
+
 2015.5.20.현재 lshort 한국어 최신 버전은 4.17-kr, 2005년 11월 5일
 https://www.ctan.org/tex-archive/info/lshort/korean
 
